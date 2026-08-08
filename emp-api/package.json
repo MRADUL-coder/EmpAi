@@ -1,0 +1,32 @@
+{
+	"name": "emp-api",
+	"version": "1.0.0",
+	"main": "index.js",
+	"scripts": {
+		"dev": "nodemon --watch src --exec ts-node src/main.ts",
+		"build": "tsc"
+	},
+	"keywords": [],
+	"author": "",
+	"license": "ISC",
+	"description": "",
+	"dependencies": {
+		"chalk": "latest",
+		"cors": "latest",
+		"dotenv": "latest",
+		"express": "latest",
+		"groq-sdk": "^1.5.0",
+		"inquirer": "latest",
+		"mongoose": "latest",
+		"morgan": "latest"
+	},
+	"devDependencies": {
+		"@types/cors": "latest",
+		"@types/express": "latest",
+		"@types/morgan": "latest",
+		"@types/node": "latest",
+		"nodemon": "latest",
+		"ts-node": "latest",
+		"typescript": "^5.9.3"
+	}
+}
